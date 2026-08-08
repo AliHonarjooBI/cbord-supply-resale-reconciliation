@@ -1,0 +1,54 @@
+PROJECT 2 — GITHUB SETUP
+
+Recommended repository name:
+cbord-supply-resale-reconciliation
+
+Recommended repository description:
+Automated cleaning, reconciliation, and zero-balance validation of inter-unit supply and resale transactions using CBORD data.
+
+Visibility:
+Public
+
+CREATE THE REPOSITORY
+
+1. Sign in to GitHub as AliHonarjooBI.
+2. Click + > New repository.
+3. Repository name:
+   cbord-supply-resale-reconciliation
+4. Description:
+   Automated cleaning, reconciliation, and zero-balance validation of inter-unit supply and resale transactions using CBORD data.
+5. Set visibility to Public.
+6. Leave Add a README file unchecked.
+7. Leave .gitignore and license as None.
+8. Click Create repository.
+
+UPLOAD
+
+Upload these items from the unzipped project folder:
+- README.md
+- images/
+
+The images folder contains:
+- 01-synthetic-supply-resale-reconciliation-report.png
+
+Suggested commit message:
+Add CBORD supply and resale reconciliation case study
+
+Suggested repository topics:
+cbord
+data-reconciliation
+financial-automation
+business-intelligence
+data-cleaning
+excel
+internal-controls
+public-institutions
+transaction-reconciliation
+synthetic-data
+
+FINAL CHECK
+
+Confirm that the screenshot renders in the README under:
+Synthetic Reconciliation Demonstration
+
+Do not upload any real transaction values, real internal unit codes, proprietary system identifiers, source text files, internal file paths, employee names, or confidential CBORD configuration details.
